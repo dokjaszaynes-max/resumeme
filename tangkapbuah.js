@@ -28,7 +28,7 @@ const FRUITS = [
 const images = {};
 for (const name of ["latar", "bakul", "bom", "epal", "oren", "pisang", "tembikai"]) {
   images[name] = new Image();
-  images[name].src = "images/" + name + ".png";
+  images[name].src = name + ".png";
 }
 
 // ===== 4. Keadaan game =====
@@ -183,7 +183,7 @@ function updateInfo() {
   livesBox.innerHTML = "";
   for (let i = 0; i < MAX_LIVES; i++) {
     const heart = document.createElement("img");
-    heart.src = "images/nyawa.png";
+    heart.src = "nyawa.png";
     heart.alt = "";
     if (i >= lives) heart.className = "lost";
     livesBox.appendChild(heart);
